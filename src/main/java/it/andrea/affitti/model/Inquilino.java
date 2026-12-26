@@ -63,5 +63,4 @@ public class Inquilino{
     public String getTelefono() {
         return telefono;
     }
-
 }
