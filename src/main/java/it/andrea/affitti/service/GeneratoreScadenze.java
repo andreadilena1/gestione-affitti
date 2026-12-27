@@ -2,11 +2,13 @@ package it.andrea.affitti.service;
 
 import it.andrea.affitti.model.Contratto;
 import it.andrea.affitti.model.Scadenza;
+import org.springframework.stereotype.Component;
 
 import java.time.YearMonth;
 import java.util.ArrayList;
 import java.util.List;
 
+@Component
 public class GeneratoreScadenze {
     public List<Scadenza> genera(Contratto contratto) {
         List<Scadenza> listaScadenze = new ArrayList<>();
