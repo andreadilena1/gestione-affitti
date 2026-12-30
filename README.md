@@ -14,6 +14,7 @@ Gestionale per piccoli proprietari che affittano stanze o altri immobili. Tiene 
 - Ripartizione delle bollette tra i contratti attivi, giorno per giorno
 - Quote condominiali e confronto con la spesa reale
 - Riepilogo mensile con incassi e arretrati
+- Bacheca avvisi per immobile e per stanza, con allegati
 
 ## Tecnologie
 - Java 21
