@@ -27,6 +27,19 @@ public class Contratto{
 
     private BigDecimal quotaCondominio;
 
+    private Short giornoPagamento = 5;
+
+    private BigDecimal cauzioneImporto;
+
+    private LocalDate cauzioneDataVersamento;
+
+    @Enumerated(EnumType.STRING)
+    private StatoCauzione cauzioneStato;
+
+    private LocalDate cauzioneDataRestituzione;
+
+    private BigDecimal cauzioneImportoRestituito;
+
     protected Contratto(){
 
     }
@@ -90,5 +103,53 @@ public class Contratto{
 
     public BigDecimal getQuotaCondominio(){
         return quotaCondominio;
+    }
+
+    public Short getGiornoPagamento() {
+        return giornoPagamento;
+    }
+
+    public void setGiornoPagamento(Short giornoPagamento) {
+        this.giornoPagamento = giornoPagamento;
+    }
+
+    public BigDecimal getCauzioneImporto() {
+        return cauzioneImporto;
+    }
+
+    public void setCauzioneImporto(BigDecimal cauzioneImporto) {
+        this.cauzioneImporto = cauzioneImporto;
+    }
+
+    public LocalDate getCauzioneDataVersamento() {
+        return cauzioneDataVersamento;
+    }
+
+    public void setCauzioneDataVersamento(LocalDate cauzioneDataVersamento) {
+        this.cauzioneDataVersamento = cauzioneDataVersamento;
+    }
+
+    public StatoCauzione getCauzioneStato() {
+        return cauzioneStato;
+    }
+
+    public void setCauzioneStato(StatoCauzione cauzioneStato) {
+        this.cauzioneStato = cauzioneStato;
+    }
+
+    public LocalDate getCauzioneDataRestituzione() {
+        return cauzioneDataRestituzione;
+    }
+
+    public void setCauzioneDataRestituzione(LocalDate cauzioneDataRestituzione) {
+        this.cauzioneDataRestituzione = cauzioneDataRestituzione;
+    }
+
+    public BigDecimal getCauzioneImportoRestituito() {
+        return cauzioneImportoRestituito;
+    }
+
+    public void setCauzioneImportoRestituito(BigDecimal cauzioneImportoRestituito) {
+        this.cauzioneImportoRestituito = cauzioneImportoRestituito;
     }
 }
