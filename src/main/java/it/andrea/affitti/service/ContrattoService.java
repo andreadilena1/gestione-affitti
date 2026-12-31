@@ -27,7 +27,7 @@ public class ContrattoService {
     public Contratto creaContratto(Contratto contratto) {
         Contratto salvato = contrattoRepository.save(contratto);                       // 1. salva il contratto
         List<Scadenza> rate = generatoreScadenze.genera(salvato);                     // 2. genera le rate
-        scadenzaRepository.saveAll(rate);              // 3. salva tutte le rate
+        scadenzaRepository.saveAll(rate);                                            // 3. salva tutte le rate
         return salvato;
     }
 }

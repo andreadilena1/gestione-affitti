@@ -69,4 +69,12 @@ public class Scadenza {
     public BigDecimal getTotale(){
         return importoCanone.add(importoCondominio);
     }
+
+    public LocalDate getDataScadenza(){
+        return mese.withDayOfMonth(contratto.getGiornoPagamento());
+    }
+
+    public boolean isInRitardo(LocalDate oggi) {
+        return !isPagata() && oggi.isAfter(getDataScadenza());
+    }
 }
